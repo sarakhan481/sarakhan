@@ -9,7 +9,7 @@ void showSCMPhases() {
     cout << "3. Status Accounting\n";
     cout << "4. Verification & Audit\n";
     cout << "5. Release Management\n";
-    cout << "\n---------------------------------------------------------\n";
+  
 }
 
 int main() {
